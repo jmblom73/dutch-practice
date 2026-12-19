@@ -314,7 +314,7 @@ body[data-view="home"] { --accent: #3B43C4; --accent-soft: #E8EAFF; }
 body[data-view="kosakata"] { --accent: #0B7A72; --accent-soft: #D9F3EF; }
 body[data-view="grammatica"] { --accent: #6A3CC0; --accent-soft: #EDE5FD; }
 body[data-view="knm"] { --accent: #B0450B; --accent-soft: #FDE8DA; }
-body[data-view="ujian"] { --accent: #1D5EC0; --accent-soft: #E0ECFC; }
+body[data-view="ujian"], body[data-view="teksten"] { --accent: #1D5EC0; --accent-soft: #E0ECFC; }
 body[data-view="gesprek"] { --accent: #277A31; --accent-soft: #E1F3E3; }
 body[data-view="riwayat"] { --accent: #B3225A; --accent-soft: #FCE3EC; }
 .tabs a[href="#home"] { --tc: #3B43C4; --tc-soft: #E8EAFF; }
@@ -325,7 +325,7 @@ a.card[href="#kosakata"] { --tc: #0B7A72; --tc-soft: #D9F3EF; }
 a.card[href="#grammatica"] { --tc: #6A3CC0; --tc-soft: #EDE5FD; }
 .tabs a[href="#knm"] { --tc: #B0450B; --tc-soft: #FDE8DA; }
 a.card[href="#knm"] { --tc: #B0450B; --tc-soft: #FDE8DA; }
-.tabs a[href="#ujian"] { --tc: #1D5EC0; --tc-soft: #E0ECFC; }
+.tabs a[href="#ujian"], .tabs a[href="#teksten"] { --tc: #1D5EC0; --tc-soft: #E0ECFC; }
 a.card[href="#ujian"] { --tc: #1D5EC0; --tc-soft: #E0ECFC; }
 .tabs a[href="#gesprek"] { --tc: #277A31; --tc-soft: #E1F3E3; }
 a.card[href="#gesprek"] { --tc: #277A31; --tc-soft: #E1F3E3; }
@@ -341,7 +341,7 @@ a.card[href="#riwayat"] { --tc: #B3225A; --tc-soft: #FCE3EC; }
   :root:not([data-theme="light"]) body[data-view="kosakata"] { --accent: #5FDCCB; --accent-soft: #123A38; }
   :root:not([data-theme="light"]) body[data-view="grammatica"] { --accent: #C6AAFF; --accent-soft: #2F2454; }
   :root:not([data-theme="light"]) body[data-view="knm"] { --accent: #FFB27E; --accent-soft: #47291A; }
-  :root:not([data-theme="light"]) body[data-view="ujian"] { --accent: #8EBCFF; --accent-soft: #1A2E52; }
+  :root:not([data-theme="light"]) body[data-view="ujian"], :root:not([data-theme="light"]) body[data-view="teksten"] { --accent: #8EBCFF; --accent-soft: #1A2E52; }
   :root:not([data-theme="light"]) body[data-view="gesprek"] { --accent: #8FE39B; --accent-soft: #183A1E; }
   :root:not([data-theme="light"]) body[data-view="riwayat"] { --accent: #FF9BC0; --accent-soft: #481A2E; }
   :root:not([data-theme="light"]) .tabs a[href="#home"] { --tc: #A9B1FF; --tc-soft: #252A57; }
@@ -352,7 +352,7 @@ a.card[href="#riwayat"] { --tc: #B3225A; --tc-soft: #FCE3EC; }
   :root:not([data-theme="light"]) a.card[href="#grammatica"] { --tc: #C6AAFF; --tc-soft: #2F2454; }
   :root:not([data-theme="light"]) .tabs a[href="#knm"] { --tc: #FFB27E; --tc-soft: #47291A; }
   :root:not([data-theme="light"]) a.card[href="#knm"] { --tc: #FFB27E; --tc-soft: #47291A; }
-  :root:not([data-theme="light"]) .tabs a[href="#ujian"] { --tc: #8EBCFF; --tc-soft: #1A2E52; }
+  :root:not([data-theme="light"]) .tabs a[href="#ujian"], :root:not([data-theme="light"]) .tabs a[href="#teksten"] { --tc: #8EBCFF; --tc-soft: #1A2E52; }
   :root:not([data-theme="light"]) a.card[href="#ujian"] { --tc: #8EBCFF; --tc-soft: #1A2E52; }
   :root:not([data-theme="light"]) .tabs a[href="#gesprek"] { --tc: #8FE39B; --tc-soft: #183A1E; }
   :root:not([data-theme="light"]) a.card[href="#gesprek"] { --tc: #8FE39B; --tc-soft: #183A1E; }
@@ -368,7 +368,7 @@ a.card[href="#riwayat"] { --tc: #B3225A; --tc-soft: #FCE3EC; }
 :root[data-theme="dark"] body[data-view="kosakata"] { --accent: #5FDCCB; --accent-soft: #123A38; }
 :root[data-theme="dark"] body[data-view="grammatica"] { --accent: #C6AAFF; --accent-soft: #2F2454; }
 :root[data-theme="dark"] body[data-view="knm"] { --accent: #FFB27E; --accent-soft: #47291A; }
-:root[data-theme="dark"] body[data-view="ujian"] { --accent: #8EBCFF; --accent-soft: #1A2E52; }
+:root[data-theme="dark"] body[data-view="ujian"], :root[data-theme="dark"] body[data-view="teksten"] { --accent: #8EBCFF; --accent-soft: #1A2E52; }
 :root[data-theme="dark"] body[data-view="gesprek"] { --accent: #8FE39B; --accent-soft: #183A1E; }
 :root[data-theme="dark"] body[data-view="riwayat"] { --accent: #FF9BC0; --accent-soft: #481A2E; }
 :root[data-theme="dark"] .tabs a[href="#home"] { --tc: #A9B1FF; --tc-soft: #252A57; }
@@ -379,7 +379,7 @@ a.card[href="#riwayat"] { --tc: #B3225A; --tc-soft: #FCE3EC; }
 :root[data-theme="dark"] a.card[href="#grammatica"] { --tc: #C6AAFF; --tc-soft: #2F2454; }
 :root[data-theme="dark"] .tabs a[href="#knm"] { --tc: #FFB27E; --tc-soft: #47291A; }
 :root[data-theme="dark"] a.card[href="#knm"] { --tc: #FFB27E; --tc-soft: #47291A; }
-:root[data-theme="dark"] .tabs a[href="#ujian"] { --tc: #8EBCFF; --tc-soft: #1A2E52; }
+:root[data-theme="dark"] .tabs a[href="#ujian"], :root[data-theme="dark"] .tabs a[href="#teksten"] { --tc: #8EBCFF; --tc-soft: #1A2E52; }
 :root[data-theme="dark"] a.card[href="#ujian"] { --tc: #8EBCFF; --tc-soft: #1A2E52; }
 :root[data-theme="dark"] .tabs a[href="#gesprek"] { --tc: #8FE39B; --tc-soft: #183A1E; }
 :root[data-theme="dark"] a.card[href="#gesprek"] { --tc: #8FE39B; --tc-soft: #183A1E; }
@@ -403,6 +403,9 @@ body {
 /* level switch */
 .seg { box-shadow: var(--shadow); border-color: transparent; }
 .seg.wrap { flex-wrap: wrap; max-width: 100%; }
+.seg.txseg { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; }
+.seg.txseg button { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: .1rem; padding: .45rem .25rem; min-width: 0; line-height: 1.2; }
+.seg.txseg small { font-weight: 500; font-size: .75rem; opacity: .85; color: inherit; }
 
 /* tabs: each tab its own colour */
 .tabs { border-bottom: 0; padding: .375rem; background: var(--surface); border-radius: 14px; box-shadow: var(--shadow); gap: .25rem; }
@@ -453,15 +456,17 @@ body::before { content: ""; position: fixed; inset: 0; z-index: -1; pointer-even
 @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) body::before { opacity: .09; } }
 :root[data-theme="dark"] body::before { opacity: .09; }
 /* tabs: icon, Dutch name and English subtitle; the active tab is a coloured block */
-.tabs { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .375rem; padding: .375rem; }
+.tabs { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: .375rem; padding: .375rem; }
 .tabs a { flex-direction: column; gap: 0; padding: .45rem .25rem .4rem; min-height: 0; line-height: 1.2; text-align: center; transition: transform .15s ease, background-color .15s; }
 .tabs a::before { display: none; }
+.tabs a span.tl { display: flex; flex-direction: column; align-items: center; min-width: 0; max-width: 100%; }
 .tabs a .ti { font-size: 1.3rem; line-height: 1.25; }
 .tabs a em { font-style: normal; font-weight: 600; font-size: .875rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .tabs a small { font-size: .6875rem; color: inherit; opacity: .75; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
 .tabs a:hover { transform: translateY(-1px); }
 .tabs a[aria-current="page"] { background: var(--tc); color: var(--accent-fg); box-shadow: 0 4px 14px color-mix(in srgb, var(--tc) 40%, transparent); }
-@media (max-width: 640px) { .tabs { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: .25rem; } .tabs a { padding: .4rem .1rem .35rem; } .tabs a em { font-size: .6875rem; } .tabs a small { font-size: .625rem; } }
+@media (max-width: 640px) { .tabs { gap: .25rem; } .tabs a { padding: .4rem .1rem .35rem; } .tabs a em { font-size: .6875rem; } .tabs a small { font-size: .625rem; } }
+@media (max-width: 560px) { .tabs { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tabs a { padding: .35rem .2rem .3rem; } .tabs a .ti { font-size: 1.1rem; } .tabs a em { font-size: .8125rem; } .tabs a small { font-size: .6875rem; } }
 /* home hero */
 .hero2 { display: grid; grid-template-columns: 1.1fr 1fr; align-items: center; overflow: hidden; border-radius: 22px; border: 1px solid var(--line); box-shadow: var(--shadow); background: linear-gradient(160deg, color-mix(in srgb, var(--accent) 18%, var(--surface)), var(--surface) 70%); }
 .hero2 > div { min-width: 0; padding: 1.25rem 1.375rem; display: grid; gap: .5rem; }
@@ -762,11 +767,12 @@ a.btn.sprec { text-decoration: none !important; display: inline-flex; align-item
     </div>
   </header>
   <nav class="tabs" aria-label="Menu">
-    <a href="#home"><span class="ti" aria-hidden="true">🏠</span><em>Home</em><small>Home</small></a>
-    <a href="#kosakata"><span class="ti" aria-hidden="true">🗂️</span><em>Woorden</em><small>Words</small></a>
-    <a href="#grammatica"><span class="ti" aria-hidden="true">🧩</span><em>Grammatica</em><small>Grammar</small></a>
-    <a href="#gesprek"><span class="ti" aria-hidden="true">💬</span><em>Gesprek</em><small>Conversation</small></a>
-    <a href="#riwayat"><span class="ti" aria-hidden="true">📈</span><em>Voortgang</em><small>Progress</small></a>
+    <a href="#home"><span class="ti" aria-hidden="true">🏠</span><span class="tl"><em>Home</em><small>Home</small></span></a>
+    <a href="#kosakata"><span class="ti" aria-hidden="true">🗂️</span><span class="tl"><em>Woorden</em><small>Words</small></span></a>
+    <a href="#grammatica"><span class="ti" aria-hidden="true">🧩</span><span class="tl"><em>Grammatica</em><small>Grammar</small></span></a>
+    <a href="#gesprek"><span class="ti" aria-hidden="true">💬</span><span class="tl"><em>Gesprek</em><small>Conversation</small></span></a>
+    <a href="#teksten"><span class="ti" aria-hidden="true">📖</span><span class="tl"><em>Teksten</em><small>Texts</small></span></a>
+    <a href="#riwayat"><span class="ti" aria-hidden="true">📈</span><span class="tl"><em>Voortgang</em><small>Progress</small></span></a>
   </nav>
   <div id="breakbar" class="note breakbar" role="status" hidden></div>
   <div id="storewarn" class="err" role="alert" hidden><b>This browser does not save your progress.</b> You can still do the exercises, but everything is lost when you close the page. Open the app in a normal window (not a private or incognito window), or allow the site to store data in your browser settings.</div>
@@ -1449,7 +1455,7 @@ let current = "home";
 
 /* ---------- study time: active minutes per day and per area, with a break reminder ---------- */
 const goalMin = () => S.goal || 60;   // minutes per day, chosen by the student
-const AREAS = [["kosakata", "Words", 70], ["grammatica", "Grammar", 50], ["gesprek", "Conversation", 60]];
+const AREAS = [["kosakata", "Words", 60], ["grammatica", "Grammar", 40], ["gesprek", "Conversation", 40], ["teksten", "Texts", 40]];
 const dayKey = d => { d = d || new Date(); return d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0"); };
 const minutesOf = (key, area) => { const d = S.t[key]; return d ? Math.floor((area ? d[area] || 0 : d.a || 0) / 60) : 0; };
 const fmtMin = m => m >= 60 ? Math.floor(m / 60) + (m >= 120 ? " hours" : " hour") + (m % 60 ? " " + (m % 60) + " min" : "") : m + " min";
@@ -1575,7 +1581,7 @@ view.addEventListener("click", e => {
 });
 
 /* Hero picture: a Dutch canal street with houses, a bike, tulips and a passing bird. */
-const HERO_ART = '<svg class="art" viewBox="0 0 400 220" role="img" aria-label="Jalan di tepi kanal di Belanda">' +
+const HERO_ART = '<svg class="art" viewBox="0 0 400 220" role="img" aria-label="A street along a canal in the Netherlands">' +
   '<defs><linearGradient id="skyg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky1)"/><stop offset="1" stop-color="var(--sky2)"/></linearGradient></defs>' +
   '<rect class="sky" width="400" height="220"/>' +
   '<circle cx="330" cy="46" r="20" fill="#FCC419" opacity=".9"/>' +
@@ -1890,7 +1896,7 @@ function nextStep() {
   const nf = fixDue().length;
   if (nf > 0 && S.last !== "ulang") return { view: "home", fix: true, text: "Review " + nf + " questions you got wrong before" };
   const ws = pool("all");
-  const order = ["kosakata", "grammatica", "gesprek"];
+  const order = ["kosakata", "grammatica", "gesprek", "teksten"];
   const first = (order.indexOf(S.last) + 1) % order.length;
   const cand = {
     kosakata: () => {
@@ -1914,6 +1920,12 @@ function nextStep() {
       if (sample) return { view: "gesprek", ai: true, text: "Conversation: speaking practice with the AI tutor" };
       const old = DIALOGS.slice().sort((a, b) => last["d:" + a.id] - last["d:" + b.id])[0];
       return old ? { view: "gesprek", id: old.id, text: "Conversation: repeat the dialogue “" + old.title + "”" } : null;
+    },
+    teksten: () => {
+      const L = { lezen: ["tl:", "Reading"], luister: ["tu:", "Listening"], spreken: ["ts:", "Speaking"] };
+      const all = ["lezen", "luister", "spreken"].flatMap(k => TX[k].filter(r => lvlOK(r.l)).map(r => ({ k, r, b: S.x[L[k][0] + r.id] })));
+      const p = all.find(x => x.b === undefined) || all.filter(x => x.b < .8).sort((a, b) => a.b - b.b)[0];
+      return p ? { view: "teksten", kind: p.k, id: p.r.id, text: L[p.k][1] + ": “" + p.r.title + "”" } : null;
     }
   };
   for (let n = 0; n < order.length; n++) { const c = cand[order[(first + n) % order.length]](); if (c) return c; }
@@ -1999,10 +2011,11 @@ function home() {
     '<div class="cards">' +
     card("kosakata", "Woorden", "Cards, quizzes and word lists. Every noun comes with de or het.", m, ws.length, "words known") +
     card("grammatica", "Grammatica", "Short lessons with exercises, compared with English.", gd, gl.length, "lessons done") +
-    '<a class="card" href="#gesprek"><h2>Gesprek</h2><p>Practice dialogues and free conversation with the AI tutor.</p><small style="display:block;margin-top:.75rem">No scores, just practice</small></a>' +
+    card("teksten", "Teksten", "Reading, listening and speaking for everyday life. Speaking: record yourself on your phone.", ["lezen", "luister", "spreken"].reduce((n, k) => n + TX[k].filter(r => lvlOK(r.l) && S.x[{ lezen: "tl:", luister: "tu:", spreken: "ts:" }[k] + r.id] !== undefined).length, 0), ["lezen", "luister", "spreken"].reduce((n, k) => n + TX[k].filter(r => lvlOK(r.l)).length, 0), "texts done") +
+    '<a class="card" href="#gesprek"><h2>Gesprek</h2><p>Practice dialogues from daily life: listen, read and say your part.</p><small style="display:block;margin-top:.75rem">No scores, just practice</small></a>' +
     "</div>" +
     '<section class="box" id="timebox"></section>' +
-    '<section class="note"><b>Suggested plan:</b> three blocks, with a short break of 5 to 10 minutes in between. <b>Woorden:</b> cards, then a quiz. <b>Grammatica:</b> one lesson, then mixed practice. <b>Gesprek:</b> a dialogue, then the AI tutor (if the AI tutor is not available, repeat a dialogue). Want a mix of topics? Choose "Alle" in the word quiz.</section>' +
+    '<section class="note"><b>Suggested plan:</b> short blocks, with a break of 5 to 10 minutes in between. <b>Woorden:</b> cards, then a quiz. <b>Grammatica:</b> one lesson, then mixed practice. <b>Gesprek:</b> a dialogue. <b>Teksten:</b> one text to read or listen to, and one speaking task. Want a mix of topics? Choose "Alle" in the word quiz.</section>' +
     '<section class="box" id="matbox"></section>' + setBox2 +
     '<details class="box"><summary style="cursor:pointer;font-weight:600;color:var(--accent)">Save or restore your progress</summary><div class="stack" style="margin-top:.75rem">' +
     '<p class="cloudinfo"></p><p class="muted">Your progress is saved in this browser. If you change device or clear your browser data, copy the code below and keep it somewhere safe (for example, send it to yourself). On the other device, first press Update material (so the extra material is there too), then paste the code into the restore box.</p>' +
@@ -2709,9 +2722,9 @@ function ujianStep() {
   }
   return { view: "ujian", part: "knmx", sim: true, text: "Simulasi KNM: 40 soal dalam 45 menit" };
 }
-const bestTxt = v => v === undefined ? "belum dicoba" : "terbaik " + Math.round(v * 100) + "%";
+const bestTxt = v => v === undefined ? "not tried yet" : "best " + Math.round(v * 100) + "%";
 const pickCard = (a, id, ic, title, tags, status, nl) => '<button type="button" class="card pick" data-a="' + a + '" data-id="' + esc(id) + '">' + icon(ic, "mid") + '<div><h3' + (nl === false ? "" : ' lang="nl"') + ">" + esc(title) + "</h3><span>" + tags.map(t => '<span class="tag">' + esc(t) + "</span>").join(" ") + "</span><br><small>" + status + "</small></div></button>";
-const resultMsg = r => r >= .8 ? "Bagus sekali. Lanjut ke latihan berikutnya." : r >= .5 ? "Sudah baik. Baca penjelasan soal yang salah, lalu coba lagi." : "Tidak apa-apa. Ulangi latihannya, lalu coba lagi.";
+const resultMsg = r => r >= .8 ? "Very good. Go on to the next exercise." : r >= .5 ? "Good. Read the explanations for the ones you got wrong, then try again." : "That's OK. Do the exercise again, then have another go.";
 async function copyText(txt, msgEl, fallbackEl) {
   let ok = false;
   try { await navigator.clipboard.writeText(txt); ok = true; }
@@ -4206,7 +4219,7 @@ function picQuiz(exit) {
 /* ---------- Riwayat (history) ---------- */
 const MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const DAYS_ID = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
-const AREA_LBL = { ulang: "Review", kosakata: "Words", grammatica: "Grammar", gesprek: "Conversation", tes: "Level test" };
+const AREA_LBL = { ulang: "Review", kosakata: "Words", grammatica: "Grammar", gesprek: "Conversation", lezen: "Reading", luisteren: "Listening", spreken: "Speaking", tes: "Level test" };
 const pctOf = e => (e[5] > 0 ? Math.round(e[4] / e[5] * 100) : null);
 const pad2 = n => String(n).padStart(2, "0");
 function riwayat() {
@@ -4343,7 +4356,216 @@ function riwayat() {
 }
 
 /* ---------- router ---------- */
-const VIEWS = { home, kosakata, grammatica, gesprek, riwayat };
+/* ---------- Teksten: reading, listening and speaking for daily life (phase 2) ----------
+   TX comes from doc2/data.py (approved check document). Listening lines: [voice, Dutch, English, speaker]. */
+const TX = {"lezen": [{"id": "afval", "l": "A2", "kind": "Brief van de gemeente", "title": "Nieuwe dagen voor het afval", "text": "Beste bewoner,\n\nVanaf 1 februari verandert de ophaaldag voor het afval in uw straat. Het restafval wordt dan op dinsdag opgehaald, niet meer op maandag. Het plastic halen we om de week op, op vrijdag.\n\nZet de container de avond ervoor aan de straat, maar niet voor 18.00 uur. Haal de lege container dezelfde dag weer binnen.\n\nOp de afvalkalender in de app ziet u alle dagen. Vragen? Bel 14 030.\n\nMet vriendelijke groet,\nGemeente Utrecht", "en": "Dear resident,\n\nFrom 1 February the collection day for rubbish in your street is changing. General waste will then be collected on Tuesday, no longer on Monday. We collect plastic every other week, on Friday.\n\nPut the bin out on the street the evening before, but not before 6 pm. Bring the empty bin back in the same day.\n\nYou can see all the days on the bin calendar in the app. Questions? Ring 14 030.\n\nKind regards,\nUtrecht City Council", "qs": [["Wanneer wordt het restafval vanaf februari opgehaald?", ["Op maandag", "Op dinsdag", "Op vrijdag"], 1, "‘Het restafval wordt dan op dinsdag opgehaald, niet meer op maandag.’"], ["Hoe vaak wordt het plastic opgehaald?", ["Elke week", "Om de week", "Eén keer per maand"], 1, "‘Om de week’ means every other week."], ["Wanneer mag u de container buiten zetten?", ["De avond ervoor, na 18.00 uur", "De ochtend ervoor", "Op elk moment"], 0, "‘De avond ervoor … maar niet voor 18.00 uur.’"]]}, {"id": "ketel", "l": "A2", "kind": "Bericht van de verhuurder", "title": "Onderhoud van de cv-ketel", "text": "Beste huurder,\n\nOp woensdag 12 maart komt een monteur van Warmtebedrijf Jansen uw cv-ketel controleren. Dit doen we elk jaar. Het onderhoud is gratis voor u.\n\nDe monteur komt tussen 8.00 en 12.00 uur. Bent u die ochtend niet thuis? Laat het ons dan voor 7 maart weten. U kunt ook een buurman of buurvrouw de sleutel geven.\n\nDe controle duurt ongeveer een halfuur. Tijdens de controle heeft u geen warm water.\n\nMet vriendelijke groet,\nWoningcorporatie Thuis", "en": "Dear tenant,\n\nOn Wednesday 12 March an engineer from Warmtebedrijf Jansen is coming to check your boiler. We do this every year. The service is free for you.\n\nThe engineer will come between 8 and 12 in the morning. Won't you be at home that morning? Then let us know before 7 March. You can also give the key to a neighbour.\n\nThe check takes about half an hour. During the check you will have no hot water.\n\nKind regards,\nWoningcorporatie Thuis (housing association)", "qs": [["Wat moet de huurder betalen voor het onderhoud?", ["Niets", "De helft", "Het hele bedrag"], 0, "‘Het onderhoud is gratis voor u.’"], ["Wat doet u als u op 12 maart niet thuis bent?", ["Niets, de monteur komt later terug", "Het voor 7 maart laten weten", "De monteur zelf bellen"], 1, "‘Laat het ons dan voor 7 maart weten.’"], ["Wat heeft u niet tijdens de controle?", ["Stroom", "Warm water", "Internet"], 1, "‘Tijdens de controle heeft u geen warm water.’"]]}, {"id": "borrel", "l": "A2", "kind": "E-mail van een collega", "title": "Vrijdagmiddagborrel", "text": "Hoi allemaal,\n\nVolgende week vrijdag gaat Marleen met pensioen. Ze werkt al dertig jaar bij ons! Daarom houden we om 16.00 uur een borrel in de kantine.\n\nWe kopen samen een cadeau voor haar. Wil je meedoen? Geef dan voor woensdag vijf euro aan Ahmed of stuur hem een betaalverzoek.\n\nNeem gerust je partner mee. Laat even weten of je komt, dan weten we hoeveel hapjes we moeten bestellen.\n\nGroetjes,\nSanne", "en": "Hi everyone,\n\nNext Friday Marleen is retiring. She has worked here for thirty years! So we're having drinks in the canteen at 4 pm.\n\nWe're buying a present for her together. Would you like to join in? Then give five euros to Ahmed before Wednesday, or send him a payment request.\n\nFeel free to bring your partner. Let us know whether you're coming, so we know how many snacks to order.\n\nBest wishes,\nSanne", "qs": [["Waarom is er een borrel?", ["Sanne is jarig", "Marleen stopt met werken", "Ahmed is nieuw"], 1, "‘Marleen gaat met pensioen’ = she is retiring."], ["Wat moet je doen als je meedoet met het cadeau?", ["Vijf euro geven aan Ahmed", "Een cadeau kopen", "Hapjes meenemen"], 0, "‘Geef dan voor woensdag vijf euro aan Ahmed.’"], ["Waarom wil Sanne weten wie er komt?", ["Voor de stoelen", "Voor de hapjes", "Voor het cadeau"], 1, "‘… dan weten we hoeveel hapjes we moeten bestellen.’"]]}, {"id": "taalcafe", "l": "A2", "kind": "Advertentie", "title": "Taalcafé in de bibliotheek", "text": "Wilt u beter Nederlands spreken? Kom naar het Taalcafé!\n\nElke dinsdagavond van 19.00 tot 20.30 uur in de bibliotheek aan het Stationsplein.\n\nU praat in kleine groepjes over gewone onderwerpen, zoals boodschappen, werk en het weer. Vrijwilligers helpen u. U hoeft zich niet aan te melden en het is gratis. Koffie en thee staan klaar.\n\nNiveau: voor iedereen die al een beetje Nederlands spreekt.\n\nMeer informatie: www.bibliotheek-voorbeeld.nl", "en": "Would you like to speak better Dutch? Come to the Language Café!\n\nEvery Tuesday evening from 7 to 8.30 pm in the library on Stationsplein.\n\nYou talk in small groups about ordinary topics, such as shopping, work and the weather. Volunteers help you. You don't need to sign up and it's free. Coffee and tea are ready for you.\n\nLevel: for everyone who already speaks a little Dutch.\n\nMore information: www.bibliotheek-voorbeeld.nl", "qs": [["Wanneer is het Taalcafé?", ["Elke dinsdagavond", "Elke zaterdagochtend", "Eén keer per maand"], 0, "‘Elke dinsdagavond van 19.00 tot 20.30 uur.’"], ["Wat kost het Taalcafé?", ["Vijf euro", "Niets", "Alleen de koffie"], 1, "‘… het is gratis.’"], ["Moet u zich eerst aanmelden?", ["Ja, online", "Ja, bij de balie", "Nee"], 2, "‘U hoeft zich niet aan te melden.’"]]}, {"id": "studiedag", "l": "B1", "kind": "Nieuwsbrief van school", "title": "Studiedag en schoolfoto", "text": "Beste ouders en verzorgers,\n\nOp maandag 3 april hebben de leerkrachten een studiedag. Alle kinderen zijn die dag vrij. De bso is wel open, maar u moet uw kind daar zelf aanmelden.\n\nOp donderdag 6 april komt de schoolfotograaf. Er worden foto's gemaakt van elke klas en van ieder kind apart. Broertjes en zusjes kunnen ook samen op de foto; geef dit voor 31 maart door aan de leerkracht.\n\nDenk eraan: na de meivakantie begint de school weer om 8.30 uur in plaats van 8.45 uur. De deuren gaan tien minuten van tevoren open.\n\nMet vriendelijke groet,\nTeam basisschool De Regenboog", "en": "Dear parents and carers,\n\nOn Monday 3 April the teachers have a training day. All the children are off that day. The after-school club is open, but you must register your child there yourself.\n\nOn Thursday 6 April the school photographer is coming. Photos will be taken of each class and of every child separately. Brothers and sisters can also have a photo together; tell the teacher before 31 March.\n\nPlease remember: after the May holiday school starts again at 8.30 instead of 8.45. The doors open ten minutes beforehand.\n\nKind regards,\nThe team at De Regenboog primary school", "qs": [["Wat gebeurt er op 3 april?", ["De kinderen hebben vrij", "De schoolfotograaf komt", "De meivakantie begint"], 0, "‘Alle kinderen zijn die dag vrij’ (studiedag = training day)."], ["Uw twee kinderen willen samen op de foto. Wat doet u?", ["Niets, dat gebeurt vanzelf", "Het voor 31 maart doorgeven aan de leerkracht", "Op 6 april naar school bellen"], 1, "‘Geef dit voor 31 maart door aan de leerkracht.’"], ["Hoe laat gaan de deuren open na de meivakantie?", ["Om 8.20 uur", "Om 8.30 uur", "Om 8.35 uur"], 0, "School starts at 8.30 and the doors open ten minutes earlier: 8.20."], ["Wat moet u zelf regelen voor 3 april?", ["Een plek op de bso", "Een foto", "Een brief voor de leerkracht"], 0, "‘De bso is wel open, maar u moet uw kind daar zelf aanmelden.’"]]}, {"id": "buurtapp", "l": "B1", "kind": "Berichten in de buurtapp", "title": "De buurtapp", "text": "Petra (nr. 14): Goedemorgen! Onze kat Tijger is sinds gisteravond weg. Hij is grijs met witte pootjes. Willen jullie in je schuur of garage kijken? Alvast bedankt!\n\nKees (nr. 3): Ik heb vanochtend een grijze kat bij de speeltuin gezien. Misschien was het Tijger?\n\nPetra (nr. 14): Dank je, Kees! Ik ga meteen kijken.\n\nNadia (nr. 22): Er ligt een pakket voor nummer 18 bij mij. De bezorger kon niemand vinden. Ik ben vanavond na zeven uur thuis.\n\nPetra (nr. 14): Gevonden! Hij zat in de schuur van nummer 9. Iedereen bedankt voor het meedenken!", "en": "Petra (no. 14): Good morning! Our cat Tijger has been missing since last night. He's grey with white paws. Could you look in your shed or garage? Thanks in advance!\n\nKees (no. 3): I saw a grey cat near the playground this morning. Perhaps it was Tijger?\n\nPetra (no. 14): Thanks, Kees! I'll go and look straight away.\n\nNadia (no. 22): There's a parcel for number 18 at my house. The delivery driver couldn't find anyone. I'm at home this evening after seven.\n\nPetra (no. 14): Found him! He was in the shed at number 9. Thanks, everyone, for helping!", "qs": [["Waar was de kat uiteindelijk?", ["Bij de speeltuin", "In de schuur van nummer 9", "In de garage van Kees"], 1, "‘Hij zat in de schuur van nummer 9.’"], ["Waarom heeft Nadia een pakket?", ["Ze heeft het besteld", "De bezorger kon niemand vinden op nummer 18", "Petra heeft het gebracht"], 1, "‘De bezorger kon niemand vinden.’"], ["Wanneer kan de buurman van nummer 18 zijn pakket halen?", ["Vanochtend", "Vanavond na zeven uur", "Morgen"], 1, "‘Ik ben vanavond na zeven uur thuis.’"]]}], "luister": [{"id": "huisarts", "l": "A2", "title": "De huisarts bellen", "sub": "Ringing the GP surgery", "lines": [[0, "Huisartsenpraktijk De Linde, goedemorgen.", "De Linde GP surgery, good morning.", "Assistente"], [1, "Goedemorgen, met Emma Smith. Ik wil graag een afspraak maken.", "Good morning, it's Emma Smith. I'd like to make an appointment, please.", "Emma"], [0, "Wat zijn uw klachten?", "What are your symptoms?", "Assistente"], [1, "Ik heb al een week keelpijn en ik hoest veel.", "I've had a sore throat for a week and I'm coughing a lot.", "Emma"], [0, "Heeft u ook koorts?", "Have you got a temperature as well?", "Assistente"], [1, "Nee, geen koorts.", "No, no temperature.", "Emma"], [0, "Dan kunt u morgen om tien over half elf komen. Lukt dat?", "Then you can come tomorrow at twenty to eleven. Is that all right?", "Assistente"], [1, "Ja, dat is goed. Dank u wel.", "Yes, that's fine. Thank you.", "Emma"]], "qs": [["Waarom belt Emma?", ["Ze heeft koorts", "Ze heeft keelpijn en hoest", "Ze wil een recept"], 1, "‘Ik heb al een week keelpijn en ik hoest veel.’"], ["Hoe laat is de afspraak?", ["10.30 uur", "10.40 uur", "11.30 uur"], 1, "‘Tien over half elf’ = 10.40. Remember: half elf = 10.30, not 11.30."]]}, {"id": "bakker", "l": "A2", "title": "Bij de bakker", "sub": "At the baker's", "lines": [[0, "Goedemiddag, zegt u het maar.", "Good afternoon, what can I get you?", "Bakker"], [1, "Ik wil graag een volkorenbrood, gesneden.", "I'd like a wholemeal loaf, sliced, please.", "Tom"], [0, "Een heel of een half?", "A whole one or a half?", "Bakker"], [1, "Een half, alstublieft. En vier krentenbollen.", "A half, please. And four currant buns.", "Tom"], [0, "Anders nog iets?", "Anything else?", "Bakker"], [1, "Nee, dat was het.", "No, that's all.", "Tom"], [0, "Dat is dan zes euro twintig. Wilt u pinnen?", "That's six euros twenty, then. Would you like to pay by card?", "Bakker"], [1, "Ja, graag.", "Yes, please.", "Tom"]], "qs": [["Wat koopt Tom?", ["Een heel brood en vier krentenbollen", "Een half brood en vier krentenbollen", "Een half brood en twee krentenbollen"], 1, "‘Een half, alstublieft. En vier krentenbollen.’"], ["Hoeveel betaalt Tom?", ["€ 6,20", "€ 6,40", "€ 2,60"], 0, "‘Zes euro twintig’ = € 6.20."]]}, {"id": "buren", "l": "A2", "title": "Kennismaken met de buren", "sub": "Meeting the neighbours", "lines": [[0, "Hallo! Wonen jullie hier sinds kort?", "Hello! Have you just moved in?", "Henk"], [1, "Ja, sinds zaterdag. Ik ben Lucy, en dat is mijn man James.", "Yes, since Saturday. I'm Lucy, and that's my husband James.", "Lucy"], [0, "Welkom in de straat! Ik ben Henk, van nummer 7. Waar komen jullie vandaan?", "Welcome to the street! I'm Henk, from number 7. Where are you from?", "Henk"], [1, "Uit Engeland, uit Bristol. James werkt hier bij een technisch bedrijf.", "From England, from Bristol. James works here for an engineering company.", "Lucy"], [0, "Leuk! Als jullie iets nodig hebben, bel gerust aan.", "Nice! If you need anything, just ring the bell.", "Henk"], [1, "Dank je wel, dat is heel aardig.", "Thank you, that's very kind.", "Lucy"]], "qs": [["Sinds wanneer wonen Lucy en James in de straat?", ["Sinds zaterdag", "Sinds een maand", "Sinds vorig jaar"], 0, "‘Ja, sinds zaterdag.’"], ["Wat zegt Henk aan het eind?", ["Kom morgen eten", "Bel gerust aan als je iets nodig hebt", "Zet de fietsen in de schuur"], 1, "‘Als jullie iets nodig hebben, bel gerust aan.’"]]}, {"id": "eerstedag", "l": "B1", "title": "De eerste werkdag", "sub": "First day at work", "lines": [[0, "Goedemorgen, jij bent vast James. Ik ben Marco, je leidinggevende.", "Good morning, you must be James. I'm Marco, your manager.", "Marco"], [1, "Goedemorgen. Ja, dat klopt. Leuk je te ontmoeten.", "Good morning. Yes, that's right. Nice to meet you.", "James"], [0, "Ik laat je eerst het gebouw zien. Daarna krijg je je laptop en je pasje.", "First I'll show you round the building. After that you'll get your laptop and your pass.", "Marco"], [1, "Prima. Hoe laat is de lunch meestal?", "Fine. What time is lunch usually?", "James"], [0, "Rond half een. We lunchen samen in de kantine; neem gerust je eigen brood mee, soep is gratis.", "Around half past twelve. We have lunch together in the canteen; feel free to bring your own sandwiches, soup is free.", "Marco"], [1, "Handig. En wie helpt me deze week als ik vragen heb?", "Handy. And who will help me this week if I have questions?", "James"], [0, "Sanne werkt je in. Ze zit naast je.", "Sanne will show you the ropes. She sits next to you.", "Marco"]], "qs": [["Wat gebeurt er eerst?", ["James krijgt zijn laptop", "Marco laat het gebouw zien", "Ze gaan lunchen"], 1, "‘Ik laat je eerst het gebouw zien. Daarna krijg je je laptop …’"], ["Wat is gratis in de kantine?", ["Brood", "Soep", "Koffie"], 1, "‘… soep is gratis.’"], ["Wie helpt James deze week?", ["Marco", "Sanne", "Niemand"], 1, "‘Sanne werkt je in’ = Sanne will show you the ropes."]]}, {"id": "station", "l": "B1", "title": "Vertraging op het station", "sub": "A delay at the station (announcement + conversation)", "lines": [[0, "Dames en heren, de intercity naar Amsterdam Centraal van 17.12 uur heeft ongeveer vijftien minuten vertraging. Deze trein vertrekt vandaag van spoor 8 in plaats van spoor 5.", "Ladies and gentlemen, the 17.12 intercity to Amsterdam Centraal is delayed by about fifteen minutes. Today this train leaves from platform 8 instead of platform 5.", "Omroep"], [1, "Pardon, ging de trein naar Amsterdam nou van spoor 8?", "Excuse me, did they say the train to Amsterdam goes from platform 8?", "Lucy"], [2, "Ja, spoor 8. En hij komt een kwartier later.", "Yes, platform 8. And it's coming a quarter of an hour late.", "Reiziger"], [1, "O nee, dan mis ik mijn aansluiting in Amsterdam.", "Oh no, then I'll miss my connection in Amsterdam.", "Lucy"], [2, "Kijk even in de reisplanner. Misschien kun je beter in Utrecht overstappen.", "Have a look in the journey planner. Perhaps you'd better change in Utrecht.", "Reiziger"]], "qs": [["Hoeveel vertraging heeft de trein?", ["Vijf minuten", "Ongeveer een kwartier", "Een halfuur"], 1, "‘Ongeveer vijftien minuten’ = about a quarter of an hour."], ["Van welk spoor vertrekt de trein vandaag?", ["Spoor 5", "Spoor 8", "Spoor 12"], 1, "‘… van spoor 8 in plaats van spoor 5.’"], ["Wat raadt de reiziger aan?", ["Een taxi nemen", "In de reisplanner kijken", "Morgen gaan"], 1, "‘Kijk even in de reisplanner.’"]]}, {"id": "verjaardag", "l": "B1", "title": "Op een verjaardag", "sub": "At a Dutch birthday party", "lines": [[0, "Hé Emma, wat leuk dat je er bent! Kom binnen.", "Hey Emma, how lovely that you've come! Come in.", "Ingrid"], [1, "Gefeliciteerd met je verjaardag! Hier, een kleinigheidje.", "Happy birthday! Here's a little something.", "Emma"], [0, "O, wat lief, dank je wel! Gefeliciteerd zeg je trouwens ook tegen de rest van de familie, hoor.", "Oh, how sweet, thank you! By the way, you also say congratulations to the rest of the family.", "Ingrid"], [1, "Echt? Tegen iedereen?", "Really? To everyone?", "Emma"], [0, "Ja, dat is hier normaal. Gefeliciteerd met je zus, met je dochter ... Wil je koffie met taart?", "Yes, that's normal here. Congratulations on your sister, on your daughter ... Would you like coffee and cake?", "Ingrid"], [1, "Lekker, graag. Wat een gezellige kring!", "Lovely, yes please. What a friendly circle!", "Emma"]], "qs": [["Wat geeft Emma aan Ingrid?", ["Bloemen", "Een klein cadeau", "Taart"], 1, "‘Een kleinigheidje’ = a little present."], ["Wat vertelt Ingrid over Nederlandse verjaardagen?", ["Je feliciteert ook de familie", "Je neemt altijd taart mee", "Je zingt niet"], 0, "In the Netherlands you also congratulate the family of the birthday person."]]}], "spreken": [{"id": "voorstellen", "l": "A2", "title": "Jezelf voorstellen", "en": "At the language café you introduce yourself. Say your name, where you are from, where you live and why you are in the Netherlands.", "model": "Hallo, ik ben Emma. Ik kom uit Engeland, uit Manchester. Ik woon nu twee maanden in Utrecht. Mijn man werkt hier, en ik wil graag Nederlands leren.", "tr": "Hello, I'm Emma. I'm from England, from Manchester. I've been living in Utrecht for two months now. My husband works here, and I'd like to learn Dutch.", "tips": ["Ik woon … in …: Dutch uses the present tense for ‘I have been living’.", "Verb second: ‘Nu woon ik …’, not ‘Nu ik woon …’."]}, {"id": "huisarts", "l": "A2", "title": "Een afspraak maken", "en": "You ring the GP surgery. Say who you are, what is wrong and that you would like an appointment.", "model": "Goedemorgen, u spreekt met Emma Smith. Ik heb sinds drie dagen hoofdpijn en koorts. Ik wil graag een afspraak maken met de huisarts.", "tr": "Good morning, Emma Smith speaking. I've had a headache and a temperature for three days. I'd like to make an appointment with the GP.", "tips": ["Sinds drie dagen: Dutch uses sinds + present tense.", "Ik wil graag … = I'd like … (polite)."]}, {"id": "bakker", "l": "A2", "title": "Iets bestellen", "en": "You are at the bakery. Order a loaf of bread and two croissants, and ask what it costs.", "model": "Goedemiddag. Ik wil graag een wit brood en twee croissants. Wat kost dat?", "tr": "Good afternoon. I'd like a white loaf and two croissants, please. How much is that?", "tips": ["Een wit brood = a white loaf; ‘brood’ is a het-word but ‘een’ stays the same."]}, {"id": "weg", "l": "A2", "title": "De weg vragen", "en": "You are looking for the station. Ask a passer-by politely how to get there and whether it is far.", "model": "Pardon, mag ik u iets vragen? Hoe kom ik bij het station? Is het ver lopen?", "tr": "Excuse me, may I ask you something? How do I get to the station? Is it far to walk?", "tips": ["Pardon / Sorry is the usual way to start.", "Hoe kom ik bij … = How do I get to …"]}, {"id": "buren", "l": "A2", "title": "Een pakketje vragen", "en": "A parcel for you was delivered to your neighbour. Ring the bell and ask for it.", "model": "Hallo, ik ben uw buurvrouw van nummer 12. Ik heb een berichtje gekregen dat er een pakket voor mij bij u ligt. Mag ik het even komen halen?", "tr": "Hello, I'm your neighbour from number 12. I got a message that there's a parcel for me at your house. May I come and collect it?", "tips": ["Use u with neighbours you don't know yet."]}, {"id": "ziekmelden", "l": "B1", "title": "Je ziek melden", "en": "You are ill and cannot go to work. Ring your manager, explain what is wrong, and say what you have arranged for your work.", "model": "Goedemorgen Marco, met James. Ik ben helaas ziek: ik heb griep en koorts. Ik kan vandaag niet komen. Ik heb Sanne al gemaild over de vergadering van vanmiddag. Ik bel morgen om negen uur weer.", "tr": "Good morning Marco, it's James. Unfortunately I'm ill: I've got flu and a temperature. I can't come in today. I've already emailed Sanne about this afternoon's meeting. I'll ring again tomorrow at nine.", "tips": ["Ik heb … gemaild: perfect tense with hebben, past participle at the end."]}, {"id": "klacht", "l": "B1", "title": "Iets ruilen in de winkel", "en": "You bought a kettle last week and it does not work. Explain the problem in the shop and say what you would like.", "model": "Goedemiddag. Ik heb vorige week deze waterkoker gekocht, maar hij doet het niet. Hier is de bon. Ik wil hem graag ruilen, of anders mijn geld terug.", "tr": "Good afternoon. I bought this kettle last week, but it doesn't work. Here's the receipt. I'd like to exchange it, or otherwise have my money back.", "tips": ["Het doet het niet = it doesn't work (very common)."]}, {"id": "weekend", "l": "B1", "title": "Over je weekend vertellen", "en": "A colleague asks about your weekend. Tell them what you did and what you thought of it.", "model": "Het was een leuk weekend. Zaterdag zijn we naar het strand in Zandvoort gegaan. Het waaide hard, maar het was mooi weer. Zondag heb ik uitgeslapen en daarna hebben we bij vrienden gegeten.", "tr": "It was a nice weekend. On Saturday we went to the beach at Zandvoort. It was very windy, but the weather was nice. On Sunday I had a lie-in and then we had dinner with friends.", "tips": ["Verbs of movement to a place take zijn: we zijn … gegaan.", "Zaterdag zijn we …: time first, then the verb."]}, {"id": "mening", "l": "B1", "title": "Je mening geven", "en": "Your neighbour asks: ‘Is the bike better than the car in the city?’ Give your opinion and one or two reasons.", "model": "Ik vind de fiets beter in de stad. Je staat nooit in de file en je hoeft geen parkeerplaats te zoeken. Bovendien is het gezond. Alleen als het hard regent, neem ik de bus.", "tr": "I think the bike is better in the city. You're never stuck in a traffic jam and you don't have to look for a parking space. Besides, it's healthy. Only when it's raining hard do I take the bus.", "tips": ["Ik vind … = I think … (opinion).", "Als het regent, neem ik …: after an als-clause, the verb comes first."]}, {"id": "uitnodigen", "l": "B1", "title": "Iemand uitnodigen", "en": "You want to invite your neighbours to a drink at your house to get to know each other. Say when, where and what you would like.", "model": "Hallo, wij zijn nieuw in de straat en we willen jullie graag beter leren kennen. Hebben jullie zin om zaterdagmiddag om vier uur iets te komen drinken bij ons, op nummer 12?", "tr": "Hello, we're new in the street and we'd like to get to know you better. Would you like to come for a drink at our place, number 12, on Saturday afternoon at four?", "tips": ["Hebben jullie zin om … te … = Would you like to …"]}]};
+const TX_IC = { afval: "afval", ketel: "huis", borrel: "werk", taalcafe: "praat", studiedag: "school", buurtapp: "buren",
+  huisarts: "huisarts", bakker: "winkel", buren: "buren", eerstedag: "werk", station: "trein", verjaardag: "feest",
+  voorstellen: "praat", weg: "kaart", ziekmelden: "medicijn", klacht: "winkel", weekend: "vakantie", mening: "fiets", uitnodigen: "feest" };
+const txBest = k => { const v = S.x[k]; return v === undefined ? "not tried yet" : "best " + Math.round(v * 100) + "%"; };
+let TXM = "lezen";   // which part of the Teksten tab is open
+const txEv = (why, text) => { const m = /‘([^’]+)’/.exec(why || ""); if (!m) return ""; const e = m[1].split("…")[0].trim().replace(/[.,]$/, ""); return e.length > 3 && String(text).indexOf(e) >= 0 ? e : ""; };
+const txQs = (R, text) => R.qs.map(x => { const ev = txEv(x[3], text); return { kicker: "Choose the right answer", prompt: '<span lang="nl">' + esc(x[0]) + "</span>", o: x[1], c: x[2], why: esc(x[3]),
+  review: '<span lang="nl">' + esc(x[0]) + "</span> → <b lang=\"nl\">" + esc(x[1][x[2]]) + "</b>. " + esc(x[3]),
+  onResult: ev ? () => setTimeout(() => highlightEv(ev), 0) : null }; });
+
+/* listening player: the whole conversation, two or three Dutch voices, pause, one sentence back, slower */
+let txp = { R: null, playing: false, cur: 0, tok: 0, slow: false, ended: false };
+function txHalt() { txp.tok++; txp.playing = false; try { if ("speechSynthesis" in window) speechSynthesis.cancel(); } catch (e) {} }
+function txPlayerHTML() {
+  const R = txp.R; if (!R) return "";
+  if (!nlVoices().length) return '<div class="player" id="txp"><div style="flex:1 1 100%"><p><b>No Dutch voice found on this device.</b></p><p class="muted" style="margin-top:.375rem">Open the app in Google Chrome. On Android: Settings › General management › Text-to-speech › Google › install the Dutch (Nederlands) voice. Until then you can read the text under “Show the text”.</p></div></div>';
+  return '<div class="player' + (txp.playing ? " playing" : "") + '" id="txp">' +
+    '<button type="button" class="btn" data-a="txtog">' + (txp.playing ? "❚❚ Pause" : txp.ended ? "▶ Play again" : txp.cur ? "▶ Continue" : "▶ Play") + "</button>" +
+    '<button type="button" class="btn ghost" data-a="txback"' + (txp.cur || txp.playing ? "" : " disabled") + ' aria-label="One sentence back">⟲ Sentence</button>' +
+    '<span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>' +
+    '<label class="row" style="gap:.375rem;font-size:.9375rem"><input type="checkbox" data-change="txslow"' + (txp.slow ? " checked" : "") + "> Slower</label>" +
+    '<small class="muted" style="flex:1 1 100%">' + (txp.ended ? "Finished. Listen again as often as you like." : "Sentence " + (txp.cur + 1) + " of " + R.lines.length + ". Read the question first, then listen.") + "</small></div>";
+}
+function txPaint() { const el = $("#txp"); if (el) el.outerHTML = txPlayerHTML(); }
+try { if ("speechSynthesis" in window) speechSynthesis.addEventListener("voiceschanged", txPaint); } catch (e) {}
+const txLineOn = j => $$("[data-tl]").forEach(e => e.classList.toggle("on", +e.dataset.tl === j));
+function txSpeakFrom(j) {
+  const R = txp.R, vs = nlVoices(); if (!R || !vs.length) return;
+  txHalt(); const tok = txp.tok;
+  txp.playing = true; txp.ended = false; txp.cur = Math.max(0, Math.min(j, R.lines.length - 1));
+  const one = () => {
+    if (tok !== txp.tok) return;
+    if (!$("#txp")) { txHalt(); return; }   // the student left this exercise
+    if (txp.cur >= R.lines.length) { txp.playing = false; txp.ended = true; txp.cur = 0; txLineOn(-1); txPaint(); return; }
+    const ln = R.lines[txp.cur], u = new SpeechSynthesisUtterance(ln[1]), v = vs[ln[0] % vs.length];
+    u.voice = v; u.lang = v.lang; u.rate = vrate(txp.slow ? .72 : .95);
+    u.pitch = vs.length < 2 ? [1, 1.35, .8][ln[0] % 3] : ln[0] >= vs.length ? 1.25 : 1;   // too few voices: change the pitch
+    let fired = false;
+    const nx = () => { if (fired) return; fired = true; clearTimeout(sf); if (tok !== txp.tok) return; txp.cur++; one(); };
+    const sf = setTimeout(nx, ln[1].length * 170 / u.rate + 4000);   // some browsers forget the end event
+    u.onend = u.onerror = nx;
+    txPaint(); txLineOn(txp.cur);
+    try { speechSynthesis.speak(u); } catch (e) { nx(); }
+  };
+  one();
+}
+const txTranscript = R => '<details class="box"><summary style="cursor:pointer;font-weight:600;color:var(--accent)">Show the text (Dutch and English)</summary><div class="transcript-box" style="margin-top:.5rem">' +
+  R.lines.map((l, i) => '<p data-tl="' + i + '"><b>' + esc(l[3]) + ':</b> <span lang="nl">' + esc(l[1]) + '</span><br><small class="muted">' + esc(l[2]) + "</small></p>").join("") + "</div></details>";
+
+/* speaking: record yourself (microphone), write or dictate what you said, compare with an example */
+let txRec = null;   // { mr, stream, chunks, t0, iv }
+const txRecOK = () => !!(navigator.mediaDevices && navigator.mediaDevices.getUserMedia && window.MediaRecorder);
+const TX_SR = window.SpeechRecognition || window.webkitSpeechRecognition || null;
+function txRecStop() { const r = txRec; txRec = null; if (!r) return; clearInterval(r.iv); try { if (r.mr.state !== "inactive") r.mr.stop(); } catch (e) {} try { r.stream.getTracks().forEach(t => t.stop()); } catch (e) {} }
+const txMicHelp = "Allow the microphone: tap the icon to the left of the web address › Permissions › Microphone › Allow. Then try again.";
+const txWords = t => String(t).toLowerCase().replace(/[^\p{L}\p{N}'\s-]/gu, " ").split(/\s+/).filter(Boolean);
+const TX_SMALL = new Set("de het een en ik je u we wij jullie ze is in op te van aan om met dat die er".split(" "));
+function txCompare(model, said) {
+  const got = new Set(txWords(said));
+  let hit = 0, of = 0;
+  const html = String(model).split(/(\s+)/).map(w => {
+    const k = txWords(w).join(""); if (!k) return esc(w);
+    if (TX_SMALL.has(k)) return esc(w);
+    of++; if (got.has(k)) { hit++; return '<span class="hit">' + esc(w) + "</span>"; }
+    return esc(w);
+  }).join("");
+  return { html, hit, of };
+}
+
+function teksten() {
+  txHalt(); txRecStop();
+  const lv = a => a.filter(r => lvlOK(r.l));
+  if (pending && pending.view === "teksten") {
+    const p = pending; pending = null;
+    const R = (TX[p.kind] || []).find(r => r.id === p.id);
+    if (R) { TXM = p.kind; return ({ lezen: txRead, luister: txListen, spreken: txSpeak })[p.kind](R); }
+  }
+  const tabs = '<div class="seg txseg" role="group" aria-label="Part">' + [["lezen", "📖 Lezen", "Reading"], ["luister", "🎧 Luisteren", "Listening"], ["spreken", "🎤 Spreken", "Speaking"]]
+    .map(x => '<button type="button" data-a="txm" data-m="' + x[0] + '" aria-pressed="' + (TXM === x[0]) + '"><span lang="nl">' + x[1] + "</span><small>" + x[2] + "</small></button>").join("") + "</div>";
+  const more = S.level === "A2" ? '<p class="muted">More texts appear when you choose level B1 at the top.</p>' : "";
+  let body = "";
+  if (TXM === "lezen") body = '<p class="muted">Letters, emails and messages from daily life in the Netherlands. Read the text, then answer the questions. Tap a sentence to hear it. The English translation is under the text.</p>' + more +
+    '<div class="lessonlist">' + lv(TX.lezen).map(r => pickCard("txr", r.id, TX_IC[r.id] || "brief", r.title, [r.l, r.kind], txBest("tl:" + r.id))).join("") + "</div>";
+  else if (TXM === "luister") body = '<p class="muted">Short conversations, read aloud by the Dutch voice of your device. You can pause, go back a sentence and listen as often as you like.</p>' + more +
+    (nlVoices().length ? "" : '<p class="note">This device has no Dutch voice yet. Open an exercise for help.</p>') +
+    '<div class="lessonlist">' + lv(TX.luister).map(r => pickCard("txu", r.id, TX_IC[r.id] || "luisteren", r.title, [r.l, r.sub], txBest("tu:" + r.id))).join("") + "</div>";
+  else body = '<p class="muted">Speaking tasks for your phone. Read the situation, then speak Dutch: record yourself with the microphone and listen back. You can also say or type your answer in the text box (tip: the microphone on your keyboard). Then compare it with an example answer.</p>' + more +
+    '<div class="lessonlist">' + lv(TX.spreken).map(r => pickCard("txs", r.id, TX_IC[r.id] || "spreken", r.title, [r.l], txBest("ts:" + r.id))).join("") + "</div>";
+  view.innerHTML = '<div class="stack"><section class="sechead">' + hero(TXM === "lezen" ? "lezen" : TXM === "luister" ? "luisteren" : "spreken") + '<div><h1>Teksten <small class="muted" style="font-weight:400">· Texts</small></h1><p class="muted" style="margin-top:.375rem">Reading, listening and speaking for everyday life.</p></div></section>' + tabs + body + "</div>";
+  H = {
+    txm: b => { TXM = b.dataset.m; teksten(); },
+    txr: b => txRead(TX.lezen.find(r => r.id === b.dataset.id)),
+    txu: b => txListen(TX.luister.find(r => r.id === b.dataset.id)),
+    txs: b => txSpeak(TX.spreken.find(r => r.id === b.dataset.id))
+  };
+}
+const txDone = () => { S.last = "teksten"; save(); };
+function txRead(R) {
+  const card = () => '<section class="textcard"><div class="sechead">' + icon(TX_IC[R.id] || "brief", "mid") + '<div><p class="kicker">' + esc(R.kind) + " · " + R.l + '</p><h2 lang="nl">' + esc(R.title) + '</h2></div></div><p class="nltext pre" lang="nl" style="margin-top:.75rem">' + sentHTML(R.text) + "</p>" +
+    '<details><summary>English translation</summary><p class="pre" style="margin-top:.5rem;white-space:pre-line">' + esc(R.en) + "</p></details></section>";
+  TXM = "lezen";
+  runMC({ qs: txQs(R, R.text), before: card, backLabel: "Teksten", exit: teksten, again: () => txRead(R), log: { m: "lezen", n: "Lezen: " + R.title, id: "tl:" + R.id },
+    onFinish: (s, n) => { setBest("tl:" + R.id, s / n); txDone(); } });
+  window.scrollTo(0, 0);
+}
+function txListen(R) {
+  txHalt(); TXM = "luister";
+  txp = { R, playing: false, cur: 0, tok: txp.tok + 1, slow: txp.slow, ended: false };
+  const card = () => '<section class="textcard"><div class="sechead">' + icon(TX_IC[R.id] || "luisteren", "mid") + '<div><p class="kicker">Luisteren · ' + R.l + '</p><h2 lang="nl">' + esc(R.title) + '</h2><p class="muted" style="margin-top:.25rem">' + esc(R.sub) + "</p></div></div>" + txPlayerHTML() + "</section>" + txTranscript(R);
+  runMC({ qs: txQs(R, ""), before: card, backLabel: "Teksten", exit: () => { txHalt(); teksten(); }, again: () => txListen(R), log: { m: "luisteren", n: "Luisteren: " + R.title, id: "tu:" + R.id },
+    onFinish: (s, n) => { txHalt(); setBest("tu:" + R.id, s / n); txDone(); },
+    custom: (s, n) => ({ title: s + " out of " + n + " correct", msg: s / n >= .8 ? "Very good! Read the text below and listen once more while you read." : "Read the text below while you listen again, then try the questions again.", html: '<div style="text-align:left;margin-top:1rem">' + txTranscript(R).replace("<details ", "<details open ") + "</div>" }),
+    handlers: { txtog: () => txH.txtog(), txback: () => txH.txback(), txslow: t => txH.txslow(t) } });
+  Object.assign(H, txH);
+  window.scrollTo(0, 0);
+}
+const txH = {
+  txtog: () => { if (txp.playing) { txHalt(); txLineOn(-1); txPaint(); } else txSpeakFrom(txp.ended ? 0 : txp.cur); },
+  txback: () => { const j = Math.max(0, txp.cur - 1); if (txp.playing) txSpeakFrom(j); else { txp.cur = j; txp.ended = false; txPaint(); } },
+  txslow: t => { txp.slow = t.checked; if (txp.playing) txSpeakFrom(txp.cur); }
+};
+function txSpeak(T) {
+  txHalt(); txRecStop(); TXM = "spreken";
+  const st = { url: "", blob: null, ext: "webm", text: "", shown: false, err: "", sec: 0 };
+  const share = () => { try { return !!(st.blob && navigator.canShare && navigator.canShare({ files: [new File([st.blob], "x." + st.ext, { type: st.blob.type })] })); } catch (e) { return false; } };
+  function recBox() {
+    if (!txRecOK()) return '<p class="note">This browser cannot record. Open the app in Google Chrome on your phone. You can still speak your answer into the text box below.</p>';
+    return '<div class="row">' + (txRec
+      ? '<button type="button" class="btn rec on" data-a="srec">■ Stop recording</button><span class="muted" id="srt">● ' + fmtClock(st.sec) + "</span>"
+      : '<button type="button" class="btn" data-a="srec">🎤 ' + (st.url ? "Record again" : "Record") + "</button>") + "</div>" +
+      (st.url && !txRec ? '<audio controls src="' + st.url + '" style="width:100%;margin-top:.5rem"></audio>' + (share() ? '<div class="row" style="margin-top:.5rem"><button type="button" class="btn ghost" data-a="sshare">📤 Send the recording (e.g. to your teacher)</button></div>' : "") : "") +
+      (st.err ? '<p class="err" role="alert" style="margin-top:.5rem">' + esc(st.err) + "</p>" : "");
+  }
+  function draw() {
+    const cmp = st.shown && st.text.trim() ? txCompare(T.model, st.text) : null;
+    view.innerHTML = '<div class="stack"><div><button type="button" class="linkbtn" data-a="sback">‹ Teksten</button></div>' +
+      '<section class="textcard"><div class="sechead">' + icon(TX_IC[T.id] || "spreken", "mid") + '<div><p class="kicker">Spreken · ' + T.l + '</p><h2 lang="nl">' + esc(T.title) + '</h2></div></div><p style="margin-top:.75rem"><b>Situation:</b> ' + esc(T.en) + "</p></section>" +
+      '<section class="box"><p class="kicker">Step 1</p><h3>Speak and record</h3><p class="muted" style="margin:.375rem 0 .75rem">Think for a moment, then press Record and say your answer in Dutch. Two or three sentences is enough. Listen back: does it sound clear?</p><div id="srecbox">' + recBox() + "</div></section>" +
+      '<section class="box"><p class="kicker">Step 2</p><h3>Write what you said</h3><p class="muted" style="margin:.375rem 0 .5rem">Type it, or tap the microphone on your keyboard and say it again in Dutch (Google keyboard: choose Dutch as input language). Then you can compare.</p>' +
+      '<textarea id="stxt" lang="nl" rows="4" class="codearea" style="font-family:inherit" placeholder="Bijvoorbeeld: Hallo, ik ben …" aria-label="What you said, in Dutch">' + esc(st.text) + "</textarea>" +
+      '<div class="row" style="margin-top:.5rem">' + (TX_SR ? '<button type="button" class="btn ghost" data-a="sdict" id="sdict">🎙️ Speak into the box</button>' : "") + '<button type="button" class="btn" data-a="scmp">Compare with the example</button></div><p id="sdmsg" class="muted" role="status" aria-live="polite"></p></section>' +
+      (st.shown ? '<section class="box"><p class="kicker">Step 3</p><h3>Example answer</h3><p class="big dk" lang="nl" style="margin-top:.5rem">' + (cmp ? cmp.html : esc(T.model)) + " " + sayBtn(T.model) + "</p>" +
+        '<p class="muted" style="margin-top:.375rem">' + esc(T.tr) + "</p>" +
+        (cmp ? '<p class="dk" style="margin-top:.5rem">You used <b>' + cmp.hit + " of " + cmp.of + '</b> important words from the example (<span class="hit">green</span>). Your answer can be different and still be good: the example is just one possibility.</p>' : "") +
+        (T.tips && T.tips.length ? '<h3 style="margin-top:.875rem">Tips</h3><ul class="rules" style="margin-top:.375rem">' + T.tips.map(t => "<li>" + esc(t) + "</li>").join("") + "</ul>" : "") +
+        '<p class="muted" style="margin-top:.75rem">Now say the example aloud a few times, together with the voice (tap the speaker). Then record yourself once more.</p></section>' +
+        '<section class="box"><p class="kicker">Step 4</p><h3>How did it go?</h3><div class="row" style="margin-top:.5rem"><button type="button" class="btn" data-a="sself" data-v="2">😊 Good</button><button type="button" class="btn ghost" data-a="sself" data-v="1">😐 OK</button><button type="button" class="btn ghost" data-a="sself" data-v="0">🙁 Practise again</button></div></section>' : "") +
+      "</div>";
+  }
+  const paintRec = () => { const b = $("#srecbox"); if (b) b.innerHTML = recBox(); };
+  const keepText = () => { const t = $("#stxt"); if (t) st.text = t.value; };
+  let sr = null;
+  H = {
+    sback: () => { txRecStop(); if (sr) try { sr.abort(); } catch (e) {} teksten(); },
+    srec: async () => {
+      keepText();
+      if (txRec) { txRecStop(); return; }
+      st.err = "";
+      let stream;
+      try { stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+      catch (e) { st.err = "The microphone is not available. " + txMicHelp; paintRec(); return; }
+      const types = ["audio/webm;codecs=opus", "audio/webm", "audio/mp4", "audio/ogg"];
+      const mt = types.find(t => { try { return MediaRecorder.isTypeSupported(t); } catch (e) { return false; } }) || "";
+      let mr; try { mr = mt ? new MediaRecorder(stream, { mimeType: mt }) : new MediaRecorder(stream); } catch (e) { stream.getTracks().forEach(t => t.stop()); st.err = "Recording does not work in this browser. Try Google Chrome."; paintRec(); return; }
+      const chunks = [];
+      mr.ondataavailable = ev => { if (ev.data && ev.data.size) chunks.push(ev.data); };
+      mr.onstop = () => {
+        const type = (mr.mimeType || mt || "audio/webm").split(";")[0];
+        st.blob = new Blob(chunks, { type }); st.ext = /mp4/.test(type) ? "m4a" : /ogg/.test(type) ? "ogg" : "webm";
+        if (st.url) try { URL.revokeObjectURL(st.url); } catch (e) {}
+        st.url = URL.createObjectURL(st.blob); paintRec();
+      };
+      st.sec = 0;
+      txRec = { mr, stream, iv: setInterval(() => { st.sec++; const e = $("#srt"); if (!e) { txRecStop(); return; } e.textContent = "● " + fmtClock(st.sec); if (st.sec >= 180) txRecStop(); }, 1000) };
+      try { mr.start(); } catch (e) { txRecStop(); st.err = "Recording does not work in this browser. Try Google Chrome."; }
+      paintRec();
+    },
+    sshare: async () => {
+      if (!st.blob) return;
+      const f = new File([st.blob], "dutch-practice-" + T.id + "." + st.ext, { type: st.blob.type });
+      try { await navigator.share({ files: [f], title: "Dutch Practice: " + T.title, text: "Spreken: " + T.title }); } catch (e) {}
+    },
+    sdict: () => {
+      const m = $("#sdmsg");
+      if (sr) { try { sr.stop(); } catch (e) {} return; }
+      try { sr = new TX_SR(); } catch (e) { sr = null; if (m) m.textContent = "Speech input is not available here. Use the microphone on your keyboard."; return; }
+      keepText();
+      const base = st.text.trim() ? st.text.trim() + " " : "";
+      sr.lang = "nl-NL"; sr.interimResults = true; sr.continuous = false;
+      sr.onresult = ev => { let fin = "", tmp = ""; for (let i = 0; i < ev.results.length; i++) { if (ev.results[i].isFinal) fin += ev.results[i][0].transcript; else tmp += ev.results[i][0].transcript; } const t = $("#stxt"); if (t) t.value = base + fin + tmp; };
+      sr.onerror = ev => { if (m) m.textContent = ev.error === "not-allowed" || ev.error === "service-not-allowed" ? txMicHelp : ev.error === "network" ? "Speech input needs an internet connection. You can also type." : "Nothing heard. Try again, or type."; };
+      sr.onend = () => { sr = null; keepText(); const b = $("#sdict"); if (b) b.textContent = "🎙️ Speak into the box"; };
+      try { sr.start(); const b = $("#sdict"); if (b) b.textContent = "■ Stop"; if (m) m.textContent = "Speak Dutch now …"; } catch (e) { sr = null; }
+    },
+    scmp: () => { keepText(); if (sr) try { sr.stop(); } catch (e) {} txRecStop(); st.shown = true; draw(); const b = $$(".box")[2]; if (b) b.scrollIntoView({ behavior: "smooth", block: "start" }); },
+    sself: b => {
+      const v = +b.dataset.v;
+      logAct("spreken", "Spreken: " + T.title, "ts:" + T.id, v, 2); setBest("ts:" + T.id, v / 2); txDone();
+      if (v === 2) confetti();
+      toast(v === 2 ? "✅ Goed zo! Saved." : v === 1 ? "👍 Saved. Try it again tomorrow." : "💪 Saved. Listen to the example and try again.");
+      if (v === 0) { st.shown = false; st.text = ""; draw(); window.scrollTo(0, 0); } else teksten();
+    }
+  };
+  draw(); window.scrollTo(0, 0);
+}
+
+const VIEWS = { home, kosakata, grammatica, gesprek, teksten, riwayat };
 function syncLevel() { $$(".lvl button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lvl === S.level))); }
 function route() {
   const name = location.hash.slice(1);
